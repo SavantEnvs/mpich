@@ -1,0 +1,2 @@
+-ppn 2 -launcher fork -bind-to core
+-n 1 /bin/true : -n 2 -env A b /bin/echo hi

@@ -1,0 +1,2 @@
+cmd=response_to_init pmi_version=2 pmi_subversion=0 rc=0
+113   cmd=fullinit-response;pmi-version=2;pmi-subversion=0;rank=0;size=2;appnum=0;debugged=FALSE;pmiverbose=FALSE;rc=0;40    cmd=job-getid-response;jobid=kvs_1;rc=0;68    cmd=info-getjobattr-response;found=TRUE;value=(vector,(0,2,1));rc=0;26    cmd=kvs-put-response;rc=0;28    cmd=kvs-fence-response;rc=0;49    cmd=kvs-get-response;found=TRUE;value=value;rc=0;54    cmd=info-getnodeattr-response;found=TRUE;value=x;rc=0;27    cmd=finalize-response;rc=0;

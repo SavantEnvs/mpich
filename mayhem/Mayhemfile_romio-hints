@@ -1,0 +1,8 @@
+project: savantenvs/mpich
+target: romio-hints
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/romio-hints/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/romio_hints @@
+    timeout: 10

@@ -1,0 +1,8 @@
+project: savantenvs/mpich
+target: mpi-unpack-external
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mpi-unpack-external/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/mpi_unpack_external @@
+    timeout: 10

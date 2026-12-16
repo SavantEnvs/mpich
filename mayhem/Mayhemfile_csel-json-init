@@ -1,0 +1,8 @@
+project: savantenvs/mpich
+target: csel-json-init
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/csel-json-init/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/csel_json_init @@
+    timeout: 10

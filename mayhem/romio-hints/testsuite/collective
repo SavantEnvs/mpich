@@ -1,0 +1,5 @@
+cb_buffer_size 1048576
+cb_nodes 1
+romio_cb_read enable
+romio_cb_write enable
+cb_config_list *:1

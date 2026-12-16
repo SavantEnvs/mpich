@@ -1,0 +1,4 @@
+cb_config_list host1:2,host2:*,*:1
+striping_factor 4
+striping_unit 65536
+romio_filesystem_type UFS:

@@ -1,0 +1,3 @@
+# Local build outputs of mayhem/build.sh; the image re-creates them.
+mayhem/build/
+mayhem/bin/

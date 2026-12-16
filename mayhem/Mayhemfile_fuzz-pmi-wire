@@ -1,0 +1,8 @@
+project: savantenvs/mpich
+target: fuzz-pmi-wire
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-pmi-wire/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/fuzz_pmi_wire
+    libfuzzer: true

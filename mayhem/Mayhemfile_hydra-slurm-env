@@ -1,0 +1,8 @@
+project: savantenvs/mpich
+target: hydra-slurm-env
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hydra-slurm-env/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/bin/hydra_slurm_env @@
+    timeout: 5

@@ -1,0 +1,4 @@
+host1:2
+host2 binding=x
+# comment
+host3:4
